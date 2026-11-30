@@ -1,6 +1,6 @@
 {
-  "_note": "Snapshot from Travelpayouts > Spotandtravel (583983) > Tools > Promo codes, 2026-11-23. Travelpayouts has no public promo-code API; refresh by hand or via the Worker DEALS list. Offers work through the tracking link (href); none of these offers use a coupon code. Travelpayouts lists no region limits. AirHelp TravelPass is included: AirHelp sells Silver/Gold/Platinum to US customers (USD pricing on airhelp.com/en/, fees updated 2026-11-09). The October AirHelp exclusion was a different offer marked not valid in the US.",
-  "updated": "2026-11-23",
+  "_note": "Snapshot from Travelpayouts > Spotandtravel (583983) > Tools > Promo codes, 2026-11-30. Travelpayouts has no public promo-code API; refresh by hand or via the Worker DEALS list. Offers work through the tracking link (href); none of these offers use a coupon code. Travelpayouts lists no region limits. AirHelp TravelPass is included: AirHelp sells Silver/Gold/Platinum to US customers (USD pricing on airhelp.com/en/, fees updated 2026-11-09). The October AirHelp exclusion was a different offer marked not valid in the US. Yesim 20% eSIM removed 2026-11-30: Travelpayouts no longer lists the offer, so the live link may be stale/dead.",
+  "updated": "2026-11-30",
   "deals": [
     {
       "brand": "AirHelp",
@@ -21,16 +21,6 @@
       "end": "2027-02-28",
       "us_valid": true,
       "href": "https://gigsky.tpx.gr/c4f8VqT8"
-    },
-    {
-      "brand": "Yesim",
-      "kind": "esim",
-      "discount": "20% off",
-      "text": "Travel eSIM data for trips abroad.",
-      "start": "2026-11-11",
-      "end": "2027-02-28",
-      "us_valid": true,
-      "href": "https://yesim.tpx.gr/v7DaS5ob"
     }
   ]
 }
